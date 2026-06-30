@@ -1,0 +1,21 @@
+# Dependências (A PASTA MAIS PESADA DO REACT - NUNCA SUBIR)
+node_modules/
+
+# Pastas de Build / Produção (arquivos gerados automaticamente)
+dist/
+build/
+.next/
+
+# Caches e logs
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de configuração do editor (VS Code)
+.vscode/
+
+# Arquivos de variáveis de ambiente (onde ficam senhas e chaves de API)
+.env
+.env.local
+node_modules
